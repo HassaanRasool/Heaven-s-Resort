@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fbf8f2;
+  --color-gold-100: #f5efe0;
+  --color-gold-200: #e8dbbc;
+  --color-gold-300: #dbc293;
+  --color-gold-400: #d0a96b;
+  --color-gold-500: #c6914b;
+  --color-gold-600: #ad743a;
+  --color-gold-700: #8b5a30;
+  --color-gold-800: #71492d;
+  --color-gold-900: #5c3c28;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --animate-fade-in: fade-in 0.5s ease-out;
+  --animate-slide-up: slide-up 0.5s ease-out;
+}
+
+:root {
+  --background: #fbf8f2;
+  /* Light creamy background */
+  --foreground: #1a1a1a;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  /* antialiased; */
+}
+
+::selection {
+  background-color: var(--color-gold-200);
+  color: var(--color-gold-900);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gold-50);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-300);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-400);
+}
